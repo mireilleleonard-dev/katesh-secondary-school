@@ -43,4 +43,4 @@ Katesh-Secondary/
 
 ## Developer
 
-Student Web Development Project
+Mireille Leonard Mwaisango
